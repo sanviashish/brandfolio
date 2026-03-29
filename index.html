@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sanvi Ashish - AI Enthusiast, Machine Learning Developer, and Tech Student">
+    <meta name="keywords" content="Sanvi Ashish, Portfolio, Machine Learning, Python, AI, Developer">
+    <meta name="author" content="Sanvi Ashish">
+    
+    <title>Sanvi Ashish - Portfolio | AI Enthusiast & ML Developer</title>
+    
+    <!-- Google Fonts - Greek Luxury Theme -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lora:wght@400;500;600&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS (Animate on Scroll) Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Sanvi</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background-animated"></div>
+        <div class="hero-parallax"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Hi, I'm <span class="highlight">Sanvi Ashish</span></h1>
+            <p class="hero-subtitle" id="typingText"></p>
+            <p class="hero-subtitle-cursor" id="typingCursor">|</p>
+            <p class="hero-description">
+                First-year CSE student at KIIT, passionate about building innovative AI solutions and exploring the depths of Machine Learning
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/sanviashish" target="_blank" class="social-icon">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/sanvi-ashish-9abb282b9" target="_blank" class="social-icon">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="mailto:sanvithecreator@gmail.com" class="social-icon">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <p>Scroll to explore</p>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-up" data-aos-delay="100">
+                    <p>
+                        I'm <strong>Sanvi Ashish</strong>, a first-year B.Tech Computer Science Engineering student at KIIT, driven by a strong interest in building a solid foundation in computer science and artificial intelligence.
+                    </p>
+                    <p>
+                        Currently exploring core programming concepts, data structures, problem-solving, and modern tech stacks with a focus on writing clean, efficient, and scalable code. I actively participate in hackathons and hands-on projects where I enjoy working on real-world problems, collaborating in teams, and learning under time constraints.
+                    </p>
+                    <p>
+                        I'm preparing for <strong>Google Summer of Code (GSoC) 2026</strong>, consistently improving my coding skills and understanding open-source workflows. Beyond technology, I'm a <strong>national-level gold medalist in Taekwondo</strong>, which has instilled in me resilience, focus, and a competitive spirit that I bring to my technical journey.
+                    </p>
+                    <div class="about-stats" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="stat">
+                            <h3>3+</h3>
+                            <p>Internships</p>
+                        </div>
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>LinkedIn Connections</p>
+                        </div>
+                        <div class="stat">
+                            <h3>1st Year</h3>
+                            <p>CSE @ KIIT</p>
+                        </div>
+                        <div class="stat">
+                            <h3>1x</h3>
+                            <p>Gold Medalist</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                
+                <!-- Programming Languages -->
+                <div class="skill-category" data-aos="zoom-in" data-aos-delay="0" data-aos-duration="800">
+                    <h3 class="category-title">Programming Languages</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">C/C++</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Machine Learning & AI -->
+                <div class="skill-category" data-aos="zoom-in" data-aos-delay="100" data-aos-duration="800">
+                    <h3 class="category-title">Machine Learning & AI</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">TensorFlow</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Scikit-learn</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Natural Language Processing</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data & Tools -->
+                <div class="skill-category" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="800">
+                    <h3 class="category-title">Data & Tools</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Pandas & NumPy</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Data Visualization</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Git & GitHub</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="skill-category" data-aos="zoom-in" data-aos-delay="300" data-aos-duration="800">
+                    <h3 class="category-title">Web Development</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML & CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">React</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">API Integration</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Other Skills -->
+                <div class="skill-category" data-aos="zoom-in" data-aos-delay="400" data-aos-duration="800">
+                    <h3 class="category-title">Other Skills</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Problem Solving</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Data Structures & Algorithms</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Collaborative Development</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Skill Tags -->
+            <div class="skill-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Machine Learning</span>
+                <span class="tag">TensorFlow</span>
+                <span class="tag">Data Science</span>
+                <span class="tag">NLP</span>
+                <span class="tag">Web Development</span>
+                <span class="tag">APIs</span>
+                <span class="tag">Git</span>
+                <span class="tag">Tkinter</span>
+                <span class="tag">Problem Solving</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                
+                <!-- Project 1 -->
+                <div class="project-card glowing-card" data-aos="zoom-in" data-aos-delay="50" data-aos-duration="800">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Command Line Weather App</h3>
+                    <p class="project-description">
+                        A real-time weather application that integrates with OpenWeatherMap API to display temperature, humidity, wind speed, and weather conditions from the command line.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">APIs</span>
+                        <span class="tag">JSON</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">GitHub</a>
+                        <a href="#" class="project-link">Demo</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glowing-card" data-aos="zoom-in" data-aos-delay="100" data-aos-duration="800">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Advanced Password Generator</h3>
+                    <p class="project-description">
+                        A feature-rich GUI password generator built with Python Tkinter. Supports custom length, character options, and clipboard copy functionality with input validation.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Tkinter</span>
+                        <span class="tag">GUI</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">GitHub</a>
+                        <a href="#" class="project-link">Demo</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glowing-card" data-aos="zoom-in" data-aos-delay="150" data-aos-duration="800">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Machine Learning Projects</h3>
+                    <p class="project-description">
+                        Collection of ML projects completed during internships at Cognifyz Technologies and CodSoft, including supervised and unsupervised learning models with real-world datasets.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">ML</span>
+                        <span class="tag">TensorFlow</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sanviashish" target="_blank" class="project-link">GitHub</a>
+                        <a href="#" class="project-link">Details</a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glowing-card" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="800">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Data Analysis & Visualization</h3>
+                    <p class="project-description">
+                        End-to-end data analysis projects using Pandas, NumPy, and Matplotlib. Includes data cleaning, exploration, and creating meaningful visualizations from complex datasets.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Pandas</span>
+                        <span class="tag">NumPy</span>
+                        <span class="tag">Data Analysis</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">GitHub</a>
+                        <a href="#" class="project-link">Notebook</a>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card glowing-card" data-aos="zoom-in" data-aos-delay="250" data-aos-duration="800">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-language"></i>
+                        </div>
+                    </div>
+                    <h3 class="project-title">NLP Applications</h3>
+                    <p class="project-description">
+                        Natural Language Processing projects exploring text preprocessing, sentiment analysis, and feature extraction techniques using industry-standard libraries.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">NLP</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">ML</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">GitHub</a>
+                        <a href="#" class="project-link">Details</a>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card glowing-card" data-aos="zoom-in" data-aos-delay="300" data-aos-duration="800">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                    <h3 class="project-title">This Portfolio Website</h3>
+                    <p class="project-description">
+                        A modern, responsive portfolio website built from scratch with vanilla HTML, CSS, and JavaScript. Features smooth animations, dark mode, and mobile optimization.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sanviashish" target="_blank" class="project-link">GitHub</a>
+                        <a href="#" class="project-link">Live</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container">
+            <h2 class="section-title">Experience & Education</h2>
+            
+            <div class="timeline">
+                <!-- Internship 1 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="0" data-aos-duration="800">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Python Programming Intern</h3>
+                            <span class="timeline-date">Feb 2026 - Mar 2026</span>
+                        </div>
+                        <p class="timeline-company">Oasis Infobyte</p>
+                        <ul class="timeline-list">
+                            <li>Recognized as a <strong>Star Performer</strong></li>
+                            <li>Completed practical Python programming tasks</li>
+                            <li>Strengthened understanding of Python fundamentals</li>
+                            <li>Enhanced problem-solving skills through real-world applications</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Internship 2 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="150" data-aos-duration="800">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Machine Learning Intern</h3>
+                            <span class="timeline-date">Nov 2025 - Dec 2025</span>
+                        </div>
+                        <p class="timeline-company">CodSoft</p>
+                        <ul class="timeline-list">
+                            <li>Gained hands-on exposure to core ML concepts</li>
+                            <li>Implemented practical ML models</li>
+                            <li>Worked on real-world projects and datasets</li>
+                            <li>Improved analytical and problem-solving skills</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Internship 3 -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300" data-aos-duration="800">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Machine Learning Intern</h3>
+                            <span class="timeline-date">Oct 2025 - Nov 2025</span>
+                        </div>
+                        <p class="timeline-company">Cognifyz Technologies</p>
+                        <ul class="timeline-list">
+                            <li>Recognized as a <strong>Star Performer</strong></li>
+                            <li>Worked with Python and reinforcement learning</li>
+                            <li>Gained practical exposure to ML applications</li>
+                            <li>Enhanced technical understanding and professional approach</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="450" data-aos-duration="800">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>B.Tech in Computer Science Engineering (AI & ML)</h3>
+                            <span class="timeline-date">2025 - 2029</span>
+                        </div>
+                        <p class="timeline-company">Kalinga Institute of Industrial Technology (KIIT)</p>
+                        <ul class="timeline-list">
+                            <li>SGPA: 7.7</li>
+                            <li>Relevant Coursework: DSA, Web Development, Machine Learning</li>
+                            <li>Active participant in hackathons and tech events</li>
+                            <li>Preparing for Google Summer of Code (GSoC) 2026</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container">
+            <h2 class="section-title">Achievements & Certifications</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card" data-aos="zoom-in" data-aos-delay="0" data-aos-duration="800">
+                    <div class="achievement-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>National Taekwondo Gold Medalist</h3>
+                    <p>National-level gold medalist in Taekwondo, demonstrating resilience, focus, and competitive spirit</p>
+                </div>
+                <div class="achievement-card" data-aos="zoom-in" data-aos-delay="100" data-aos-duration="800">
+                    <div class="achievement-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Star Performer - Cognifyz</h3>
+                    <p>Recognized as Star Performer at Cognifyz Technologies for outstanding ML work</p>
+                </div>
+                <div class="achievement-card" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="800">
+                    <div class="achievement-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Star Performer - Oasis Infobyte</h3>
+                    <p>Recognized as Star Performer at Oasis Infobyte for exceptional Python programming skills</p>
+                </div>
+                <div class="achievement-card" data-aos="zoom-in" data-aos-delay="300" data-aos-duration="800">
+                    <div class="achievement-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Generative AI Certification</h3>
+                    <p>Completed certification courses in Generative AI and Agentic AI</p>
+                </div>
+                <div class="achievement-card" data-aos="zoom-in" data-aos-delay="400" data-aos-duration="800">
+                    <div class="achievement-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>500+ LinkedIn Connections</h3>
+                    <p>Active in professional network with growing presence in tech community</p>
+                </div>
+                <div class="achievement-card" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="800">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>GSoC Aspirant 2026</h3>
+                    <p>Actively preparing for Google Summer of Code 2026 with focus on open-source contributions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="section-subtitle">Feel free to reach out for collaborations, opportunities, or just a friendly chat!</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:sanvithecreator@gmail.com">sanvithecreator@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/sanvi-ashish-9abb282b9" target="_blank">Connect with me</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <div>
+                            <h4>GitHub</h4>
+                            <a href="https://github.com/sanviashish" target="_blank">Check my repositories</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Greater Delhi Area, India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm" data-aos="fade-left" data-aos-delay="100">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sanvi Ashish</h3>
+                    <p>AI Enthusiast | ML Developer | Tech Student</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="footer-social">
+                        <a href="https://github.com/sanviashish" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/sanvi-ashish-9abb282b9" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="mailto:sanvithecreator@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sanvi Ashish. All rights reserved. | Built with <i class="fas fa-heart"></i> and Code</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
